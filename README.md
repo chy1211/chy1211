@@ -6,8 +6,8 @@ M.S. in Intelligent Commerce (Information Management), National Kaohsiung Univer
 I build Python backend services, LLM / RAG applications, knowledge graph systems, and Docker-deployed web apps with a focus on verifiable outputs and maintainable operations.
 
 ### Featured Projects
-- **[Cybersecurity Learning Platform](https://github.com/chy1211/cybersecurity-learning-platform)** — M.S. thesis project. A cybersecurity knowledge graph and Graph RAG learning platform built with Flask, React, and Neo4j (4,559 validated triples, 2,763 nodes; **BEMST 2026 Best Paper Award**).
 - **[MusicBot + Web Dashboard](https://github.com/chy1211/MusicBot)** — Discord music bot featuring a Vue 3 web dashboard, PWA support, synced lyrics, and Docker-first packaging.
+- **[Cybersecurity Learning Platform](https://github.com/chy1211/cybersecurity-learning-platform)** — M.S. thesis project. A cybersecurity knowledge graph and Graph RAG learning platform built with Flask, React, and Neo4j (4,559 validated triples, 2,763 nodes; **BEMST 2026 Best Paper Award**).
 - **[MiTrip](https://github.com/chy1211/MiTrip)** — Personalized travel itinerary recommendation app built with Expo, Flask, and MySQL (**ICIM 2023**).
 
 ### Core Toolkit
